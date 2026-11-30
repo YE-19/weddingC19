@@ -79,8 +79,8 @@ export const INVITATION_DATA = {
   // تفاصيل المكان وخريطة الموقع
   location: {
     title: "LOCATION",
-    venueName: "اللوكيشن اهو",
-    venueNameAr: "اللوكيشن اهو",
+    venueName: "Arkan Hall at El Safwa Club",
+    venueNameAr: "Arkan Hall at El Safwa Club",
     address: "",
     addressAr: "",
     mapUrl: "https://maps.google.com/?q=30.286339,31.733053",
